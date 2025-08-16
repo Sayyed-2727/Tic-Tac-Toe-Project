@@ -130,7 +130,7 @@
             button1.TabIndex = 6;
             button1.Tag = "?";
             button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            button1.Click += button_Click;
             // 
             // button5
             // 
@@ -143,7 +143,7 @@
             button5.TabIndex = 7;
             button5.Tag = "?";
             button5.UseVisualStyleBackColor = true;
-            button5.Click += button5_Click;
+            button5.Click += button_Click;
             // 
             // button9
             // 
@@ -156,7 +156,7 @@
             button9.TabIndex = 8;
             button9.Tag = "?";
             button9.UseVisualStyleBackColor = true;
-            button9.Click += button9_Click;
+            button9.Click += button_Click;
             // 
             // button8
             // 
@@ -169,7 +169,7 @@
             button8.TabIndex = 9;
             button8.Tag = "?";
             button8.UseVisualStyleBackColor = true;
-            button8.Click += button8_Click;
+            button8.Click += button_Click;
             // 
             // button7
             // 
@@ -182,7 +182,7 @@
             button7.TabIndex = 10;
             button7.Tag = "?";
             button7.UseVisualStyleBackColor = true;
-            button7.Click += button7_Click;
+            button7.Click += button_Click;
             // 
             // button6
             // 
@@ -195,7 +195,7 @@
             button6.TabIndex = 11;
             button6.Tag = "?";
             button6.UseVisualStyleBackColor = true;
-            button6.Click += button6_Click;
+            button6.Click += button_Click;
             // 
             // button4
             // 
@@ -208,7 +208,7 @@
             button4.TabIndex = 12;
             button4.Tag = "?";
             button4.UseVisualStyleBackColor = true;
-            button4.Click += button4_Click;
+            button4.Click += button_Click;
             // 
             // button3
             // 
@@ -221,7 +221,7 @@
             button3.TabIndex = 13;
             button3.Tag = "?";
             button3.UseVisualStyleBackColor = true;
-            button3.Click += button3_Click;
+            button3.Click += button_Click;
             // 
             // button2
             // 
@@ -234,7 +234,7 @@
             button2.TabIndex = 14;
             button2.Tag = "?";
             button2.UseVisualStyleBackColor = true;
-            button2.Click += button2_Click;
+            button2.Click += button_Click;
             // 
             // Form1
             // 
@@ -260,6 +260,7 @@
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
+            Click += button_Click;
             Paint += Form1_Paint;
             ResumeLayout(false);
             PerformLayout();
